@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
         }
         var textState by remember { mutableStateOf("Android") }
         var fontFamily by remember { mutableStateOf(FontFamily(Font(R.drawable.negare))) }
-        val changedFont:(font: Int) -> Unit ={
+        val changedFont: (font: Int) -> Unit = {
             fontFamily = FontFamily(Font(it))
         }
         Box(
@@ -126,15 +126,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.negare)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.negare),
                                 contentDescription = null,
@@ -151,15 +152,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.rubik)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.rubik),
                                 contentDescription = null,
@@ -176,15 +178,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.yekan)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.yekan),
                                 contentDescription = null,
@@ -201,15 +204,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.negare)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.negare),
                                 contentDescription = null,
@@ -226,15 +230,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.rubik)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.rubik),
                                 contentDescription = null,
@@ -251,15 +256,16 @@ class MainActivity : ComponentActivity() {
                             containerColor = Color.White
                         ),
                         elevation = CardDefaults.cardElevation(8.dp),
-                        modifier = Modifier.padding(end = 10.dp)){
+                        modifier = Modifier.padding(end = 10.dp)
+                    ) {
                         Column(
                             modifier = Modifier
                                 .padding(vertical = 6.dp, horizontal = 12.dp)
-                                .clickable{
+                                .clickable {
                                     changedFont(R.font.yekan)
                                 },
                             horizontalAlignment = Alignment.CenterHorizontally
-                        ){
+                        ) {
                             Image(
                                 painter = painterResource(R.drawable.yekan),
                                 contentDescription = null,
@@ -270,11 +276,12 @@ class MainActivity : ComponentActivity() {
                             Text("Font6")
                         }
                     }
+                }
             }
         }
-    }
 
-}}
+    }
+}
 
 
 
